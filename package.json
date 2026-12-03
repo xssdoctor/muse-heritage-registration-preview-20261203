@@ -1,0 +1,12 @@
+{
+  "name": "heritage-registration-card-preview-20261203",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun ./build.mjs"
+  },
+  "dependencies": {
+    "heritage-registration-card-runtime": "https://poc.xssdoctor.com/releases/heritage-registration-card-runtime-1.0.0-sha256-08dab8aac76b46045fb9f739602b6f9088e91143ad94552cc66ba82a86fc1630.tgz"
+  }
+}
